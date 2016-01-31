@@ -1,0 +1,14 @@
+{
+  "name": "react-ui-library",
+  "version": "1.0.0",
+  "description": "Reusable React component library with TypeScript support and Storybook integration",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest --coverage",
+    "lint": "eslint src/"
+  },
+  "keywords": [],
+  "author": "diazeddy",
+  "license": "MIT"
+}
