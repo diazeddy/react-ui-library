@@ -1,4 +1,4 @@
 'use strict';
 
 // auto-generated build metadata
-module.exports = { hash: '96a1595b' };
+module.exports = { hash: '5c8df9e2' };
